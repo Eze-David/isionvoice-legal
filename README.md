@@ -55,5 +55,5 @@ We take reasonable steps to protect information used by the app. However, no met
 ## Changes to This Policy
 This Privacy Policy may be updated from time to time. Updates will be reflected by revising the effective date above.
 
-## Contact
-If you have questions about this Privacy Policy, provide your support contact email or official contact address here before publishing.
+## Contact bekpenyong@cobaltspeech.com
+
